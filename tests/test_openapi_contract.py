@@ -10,3 +10,7 @@ def test_versioned_openapi_contract_exposes_product_routes():
         assert path in paths
     assert "PredictionRequest" in document["components"]["schemas"]
     assert "ErrorResponse" in document["components"]["schemas"]
+    assert (
+        paths["/v1/predict"]["post"]["responses"]["422"]["description"]
+        == "Request validation failed"
+    )

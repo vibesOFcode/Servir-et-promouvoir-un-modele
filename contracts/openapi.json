@@ -227,7 +227,7 @@
                 }
               }
             },
-            "description": "Unprocessable Content"
+            "description": "Request validation failed"
           },
           "503": {
             "content": {
@@ -237,7 +237,7 @@
                 }
               }
             },
-            "description": "Service Unavailable"
+            "description": "Service unavailable"
           }
         },
         "summary": "Health",
@@ -266,7 +266,7 @@
                 }
               }
             },
-            "description": "Unprocessable Content"
+            "description": "Request validation failed"
           },
           "503": {
             "content": {
@@ -276,7 +276,7 @@
                 }
               }
             },
-            "description": "Service Unavailable"
+            "description": "Service unavailable"
           }
         },
         "summary": "Metrics",
@@ -307,7 +307,7 @@
                 }
               }
             },
-            "description": "Unprocessable Content"
+            "description": "Request validation failed"
           },
           "503": {
             "content": {
@@ -317,7 +317,7 @@
                 }
               }
             },
-            "description": "Service Unavailable"
+            "description": "Service unavailable"
           }
         },
         "summary": "Model Info",
@@ -358,7 +358,7 @@
                 }
               }
             },
-            "description": "Unprocessable Content"
+            "description": "Request validation failed"
           },
           "503": {
             "content": {
@@ -368,7 +368,7 @@
                 }
               }
             },
-            "description": "Service Unavailable"
+            "description": "Service unavailable"
           }
         },
         "summary": "Predict",
@@ -397,7 +397,7 @@
                 }
               }
             },
-            "description": "Unprocessable Content"
+            "description": "Request validation failed"
           },
           "503": {
             "content": {
@@ -407,7 +407,7 @@
                 }
               }
             },
-            "description": "Service Unavailable"
+            "description": "Service unavailable"
           }
         },
         "summary": "Health",
@@ -436,7 +436,7 @@
                 }
               }
             },
-            "description": "Unprocessable Content"
+            "description": "Request validation failed"
           },
           "503": {
             "content": {
@@ -446,7 +446,7 @@
                 }
               }
             },
-            "description": "Service Unavailable"
+            "description": "Service unavailable"
           }
         },
         "summary": "Metrics",
@@ -477,7 +477,7 @@
                 }
               }
             },
-            "description": "Unprocessable Content"
+            "description": "Request validation failed"
           },
           "503": {
             "content": {
@@ -487,7 +487,7 @@
                 }
               }
             },
-            "description": "Service Unavailable"
+            "description": "Service unavailable"
           }
         },
         "summary": "Model Info",
@@ -528,7 +528,7 @@
                 }
               }
             },
-            "description": "Unprocessable Content"
+            "description": "Request validation failed"
           },
           "503": {
             "content": {
@@ -538,7 +538,7 @@
                 }
               }
             },
-            "description": "Service Unavailable"
+            "description": "Service unavailable"
           }
         },
         "summary": "Predict",
